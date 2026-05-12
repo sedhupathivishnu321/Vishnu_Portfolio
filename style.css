@@ -1,0 +1,83 @@
+
+body{
+    margin:0;
+    font-family:'Poppins',sans-serif;
+    background:#f5f7fb;
+    color:#1a1a1a;
+}
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+    padding:50px 0;
+}
+
+.hero{
+    background:linear-gradient(135deg,#081c2d,#0d4d70);
+    color:white;
+    text-align:center;
+    padding:120px 20px;
+}
+
+.hero h1{
+    font-size:56px;
+    margin-bottom:10px;
+}
+
+.hero p{
+    font-size:20px;
+}
+
+.hero-buttons{
+    margin-top:30px;
+}
+
+.hero-buttons a{
+    text-decoration:none;
+    background:#00bcd4;
+    color:white;
+    padding:12px 22px;
+    border-radius:6px;
+    margin:10px;
+    display:inline-block;
+}
+
+h2{
+    color:#0d4d70;
+    margin-bottom:20px;
+}
+
+.card,.project,.publication{
+    background:white;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:8px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.08);
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:15px;
+}
+
+.skill{
+    background:white;
+    padding:16px;
+    border-radius:8px;
+    text-align:center;
+    box-shadow:0 2px 8px rgba(0,0,0,0.08);
+    font-weight:600;
+}
+
+ul li{
+    margin-bottom:10px;
+}
+
+footer{
+    background:#081c2d;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
